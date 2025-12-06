@@ -1,18 +1,10 @@
 import './App.css'
 
-const frontendFrameworks = [
-    {
-        id: 1,
-        name: "NextJs"
-    },
-    {
-        id: 2,
-        name: "VueJs"
-    },
-    {
-        id: 3,
-        name: "Angular"
-    }
+const teams = [
+    { id: 1, name: "Team A" },
+    { id: 2, name: "Team B" },
+    { id: 3, name: "Team C" },
+    { id: 4, name: "Team D" }
 ];
 
 function App() {
